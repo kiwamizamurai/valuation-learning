@@ -1,0 +1,69 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "企業価値評価完全ガイド"
+  subtitle: "DCF法・マルチプル法・LBO分析の理論と実践"
+  author: 
+    - name: "Your Name"
+  date: today
+  chapters:
+    - index.qmd
+    - chapter01.qmd
+    - chapter02.qmd
+    - chapter03.qmd
+    - chapter04.qmd
+    - chapter05.qmd
+    - chapter06.qmd
+    - chapter07.qmd
+    - chapter08.qmd
+    - chapter09.qmd
+  
+  repo-url: https://github.com/yourusername/valuation-book
+  repo-actions: [edit, issue]
+  
+  sidebar:
+    style: docked
+    background: light
+    
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
+    code-tools: true
+    highlight-style: github
+    mermaid:
+      theme: default
+    
+  pdf:
+    documentclass: book
+    geometry: 
+      - top=30mm
+      - bottom=30mm
+      - left=25mm
+      - right=25mm
+    papersize: a4
+    lang: ja
+    pdf-engine: xelatex
+    mainfont: "Noto Serif CJK JP"
+    sansfont: "Noto Sans CJK JP"
+    monofont: "Source Code Pro"
+    fontsize: 11pt
+    linestretch: 1.5
+    
+  epub:
+    cover-image: cover.png
+
+execute:
+  echo: true
+  warning: false
+  message: false
+  cache: true
+
+lang: ja
